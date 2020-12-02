@@ -1,6 +1,6 @@
 
-Dans ce projet on a deux idée inoventes et différentes recus de la part des membres de groupe
-lídee et  la description  des deux  sujets vous la trouvre cidessous :
+Dans ce projet on a deux idées inoventes et différentes recus de la part des membres de groupe
+l'idee et  la description  des deux  sujets vous la trouverez ci-dessous :
 # Site de voyage 
 **Idée de projet** : Développement d’un site web qui organise des voyages online sous le nom “Aji Nsafrou Majmo3in". Chaque personne peut créer un compte sur lequel il peut poster des propositions de voyage et chercher des membres pour l'accompagner ou bien rejoindre une proposition déjà publiée.  
 
@@ -93,3 +93,34 @@ lídee et  la description  des deux  sujets vous la trouvre cidessous :
 
 ***
 # site de restauration
+Ce projet est une application Web que nous allons développé pour fournir à nos clients des services de commande, de livraison et de réservation de table de restaurant en ligne. Nos clients peuvent commander de le plat souhaitable ou réserver une table dans un restaurant en ligne en fonction du type de cuisine qu'ils aiment, de l'emplacement, de la fourchette 
+de prix, etc. Nous communiquons avec nos utilisateurs par SMS et e-mails. Nos clients sont tenus de créer un compte sur notre site Web pour assurer la sécurité et une expérience personnalisée lorsque d'autres améliorations sont apportées au site Web.
+
+## App Features
+
+**Registration And Creating A Profile:**
+Ceci va nous aider à reconnaitre nos clients est de réduire les informations à remplir lors d'une commande
+
+**Menu Listing:**
+Notre App nous donne une superbe vue de son menu sous chaque catégorie. Les clients doivent simplement cliquer pour afficher ses détails et l'ajouter au panier.
+
+**Smart Payment:**
+Notre application a la meilleure intégration de paiement. Le client doit simplement sélectionner l'option de paiement préférée, remplir ses coordonnées respectives et payer sa commande.
+
+**Notifications:**
+Celui-ci peut être utilisé pour envoyer des informations sur les nouvelles offres, l'état des commandes, le paiement, etc. Les clients sont tenus informés sur l'ensemble du cycle.
+
+**Order Status:**
+Cela aide le client à suivre sa commande. Donne à l'utilisateur une meilleure image de sa commande passée, de son statut, etc.
+
+**My Cart:**
+Affiche toutes les commandes passées, la quantité commandée et le montant total à payer. Les utilisateurs peuvent modifier la commande, si nécessaire et sur confirmation procéder au 
+paiement. Les commandes passées peuvent également être supprimées, si nécessaire, en allant sur cette page.
+
+## Tools and Technologies
+1.  Eclipse IDE for Enterprise Java Developers
+
+1.  Tomcat v9
+
+1.  SQL server
+...
