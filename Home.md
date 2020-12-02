@@ -1,6 +1,7 @@
 
 Dans ce projet on a deux idées inoventes et différentes recus de la part des membres de groupe
-l'idee et  la description  des deux  sujets vous la trouverez ci-dessous :
+
+L'idee et  la description  de chaque sujets vous la trouverez ci-dessous :
 # Site de voyage 
 **Idée de projet** : Développement d’un site web qui organise des voyages online sous le nom “Aji Nsafrou Majmo3in". Chaque personne peut créer un compte sur lequel il peut poster des propositions de voyage et chercher des membres pour l'accompagner ou bien rejoindre une proposition déjà publiée.  
 
