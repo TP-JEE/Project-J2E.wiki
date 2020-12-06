@@ -6,7 +6,7 @@ L'idée et  la description  de chaque sujets vous les trouverez ci-dessous :
 **Idée de projet** : Développement d’un site web qui organise des voyages online sous le nom “Aji Nsafrou Majmo3in". Chaque personne peut créer un compte sur lequel il peut poster des propositions de voyage et chercher des membres pour l'accompagner ou bien rejoindre une proposition déjà publiée.  
 
 ## 1/page d'accueil  :
-* affichage des publications de voyages
+* affichage des publications de voyages 
 
 * une zone pour  se connecter / s'enregistrer 
 
